@@ -4,3 +4,7 @@ BFast tutorial + story map implementation
 Tuesday 
 Bfast tweeks + visualising end maps
 
+Wednesday 
+
+..
+
