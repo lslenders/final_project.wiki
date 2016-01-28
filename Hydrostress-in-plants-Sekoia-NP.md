@@ -5,6 +5,6 @@ Tuesday
 Bfast tweeks + visualising end maps
 
 Wednesday 
+extra (timeslieder + Rpubs
 
-..
 
