@@ -7,8 +7,8 @@ Here a time schedule for the project: Hydrostress in
 3. Visualise Distribution greenness 
 4. find major differences over time
 (if time left: make a dynamic slider-map: to see the before and after)
-(if time left: correlate NDVI to water availability)
-5 Visualise Expected outcome
+(if time left: correlate NDVI to water availability)  
+5. Visualise Expected outcome
 
 #2Specific knowledge
 
